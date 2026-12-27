@@ -61,3 +61,9 @@ A secure system designed to **protect examination question papers** from unautho
 ▸ ⚡ Lightweight architecture  
 
 ---
+
+---
+
+## License
+
+Licensed under the [MIT License](./LICENSE).
